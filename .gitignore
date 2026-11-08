@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Memória do Gateto (alma, estado e dados pessoais): nunca vai para o repositório
+memory/
+
+# Sistema e editores
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Ferramentas locais
+.claude/
