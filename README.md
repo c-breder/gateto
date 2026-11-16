@@ -39,7 +39,7 @@ Minha intensão é reescrever o projeto pestinha criando o meu gateto baseado na
 
 - Funcionais (RF): o que ele faz.
     RF01 - Fica na tela principal, sobre qualquer programa.
-    RF02 - Ele pode ler o que esta na tela
+    RF02 - Ele pode ler o que esta na tela (revisar)
     RF03 - Ele consegue andar pelos cantos da tela exemplo: ficar de cabeça para baixo no topo da tela.
     RF04 - Ele pode pedir para dormir.
         1 - Ele deita no canto da tela e dorme.
